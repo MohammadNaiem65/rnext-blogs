@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<!-- Banner Placeholder -->
+<p align="center">
+  <img src="https://via.placeholder.com/900x200.png?text=Frontend+Engineer+•+Sharing+React+%26+Next.js+Knowledge" alt="Banner: Frontend Engineer • Sharing React & Next.js Knowledge"/>
+</p>
 
-## Getting Started
+<h1 align="center">🌟 React & Next.js Learning Series — Code & Articles</h1>
+<p align="center">
+  <strong>Frontend Engineer • Sharing React & Next.js Knowledge</strong>
+</p>
 
-First, run the development server:
+<p align="center">
+  <a href="https://github.com/MohammadNaiem65"><img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/rifat-ahmed-tusar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://ahmedrtusar.web.app/"><img src="https://img.shields.io/badge/Portfolio-1DA1F2?style=for-the-badge&logo=web&logoColor=white" alt="Portfolio"></a>
+  <a href="mailto:ahmedrtusar71@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 📌 About This Repository
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+This repository contains all the **React** and **Next.js** code samples, mini-projects, and best practices I share through my blogs.  
+It demonstrates my ability to **write clean, production-ready code** while teaching and documenting concepts for other developers.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🧩 Skills & Tech Demonstrated
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Area                           | Skills & Tools                                           |
+| ------------------------------ | -------------------------------------------------------- |
+| **Frontend Development**       | React, Next.js, JavaScript, TypeScript                   |
+| **Architecture & Patterns**    | Component Design, State Management, API Integration      |
+| **Modern Web Essentials**      | SSR, SSG, ISR, Server Actions, Routing, Data Fetching    |
+| **Best Practices**             | Clean Code, Reusability, Folder Structure, Performance   |
+| **Communication & Leadership** | Technical writing, developer education, content creation |
 
-## Learn More
+## 📂 What’s Inside
 
-To learn more about Next.js, take a look at the following resources:
+- **Practical examples & mini-projects** reflecting real-world scenarios
+- **Documented code** aligned with my educational content
+- **Incremental progression** from fundamentals to advanced concepts
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🚀 How to Use This Repository
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Browse by topic or article number
+2. Explore the code and comments
+3. Run examples locally
+4. Apply concepts in your own projects
+5. ⭐ Star the repo to show support
 
-## Deploy on Vercel
+## 🔗 Connect & Follow
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Portfolio Website:** [ahmedrtusar.web.app](https://ahmedrtusar.web.app/)
+- **LinkedIn:** [Rifat Ahmed Tusar](https://www.linkedin.com/in/rifat-ahmed-tusar/)
+- **Email:** [ahmedrtusar71@gmail.com](mailto:ahmedrtusar71@gmail.com)
