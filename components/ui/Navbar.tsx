@@ -24,13 +24,25 @@ export default function Navbar() {
         </Link>
 
         <nav className="flex flex-wrap items-center justify-center text-base">
-          <Link href="/ssg" className="mr-5 duration-300 hover:text-white">
+          <Link
+            href="/ssg"
+            prefetch={false}
+            className="mr-5 duration-300 hover:text-white"
+          >
             SSG
           </Link>
-          <Link href="/isr" className="mr-5 duration-300 hover:text-white">
+          <Link
+            href="/isr"
+            prefetch={false}
+            className="mr-5 duration-300 hover:text-white"
+          >
             ISR
           </Link>
-          <Link href="/ssr" className="mr-5 duration-300 hover:text-white">
+          <Link
+            href="/ssr"
+            prefetch={false}
+            className="mr-5 duration-300 hover:text-white"
+          >
             SSR
           </Link>
         </nav>
